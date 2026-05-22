@@ -1,0 +1,34 @@
+import { createFileRoute } from "@tanstack/react-router";
+import { LegalLayout } from "@/components/LegalLayout";
+
+export const Route = createFileRoute("/entrega")({
+  head: () => ({
+    meta: [
+      { title: "Política de Entrega — CauterMix" },
+      { name: "description", content: "Prazos, regiões atendidas e modalidade de pagamento na entrega." },
+    ],
+    links: [{ rel: "canonical", href: "/entrega" }],
+  }),
+  component: () => (
+    <LegalLayout title="Política de Entrega">
+      <h2>Prazo de entrega</h2>
+      <ul>
+        <li>Capitais e regiões metropolitanas: 3 a 7 dias úteis;</li>
+        <li>Demais regiões: 5 a 12 dias úteis;</li>
+        <li>O prazo começa a contar após a confirmação do pedido.</li>
+      </ul>
+
+      <h2>Frete grátis</h2>
+      <p>Atualmente oferecemos frete grátis para todo o Brasil em todas as modalidades.</p>
+
+      <h2>Pague na entrega (COD)</h2>
+      <p>Disponível para regiões selecionadas, mediante validação no checkout. O pagamento é feito diretamente ao entregador, em dinheiro ou via Pix, no momento do recebimento. Sujeito a confirmação telefônica antes do envio.</p>
+
+      <h2>Rastreio</h2>
+      <p>Após o despacho, você recebe o código de rastreamento por e-mail e WhatsApp.</p>
+
+      <h2>Endereço incorreto / ausência</h2>
+      <p>Em caso de endereço incorreto ou ausência no momento da entrega, o pedido pode ser devolvido. Custos de reenvio podem ser cobrados.</p>
+    </LegalLayout>
+  ),
+});
